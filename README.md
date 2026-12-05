@@ -28,9 +28,7 @@
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,java,html,css,js](https://skillicons.dev/icons?i=cpp,python,java,html,css,js)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=cpp,python,java,html,css,js](https://skillicons.dev/icons?i=cpp,python,java,html,css,js)" /> \</p>
 
 **Tools & Platforms**
 
@@ -38,9 +36,7 @@
 
 **Currently Exploring**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,mysql,js,python](https://skillicons.dev/icons?i=java,mysql,js,python)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,mysql,js,python](https://skillicons.dev/icons?i=java,mysql,js,python)" /> \</p>
 
 ---
 
@@ -56,22 +52,15 @@
 
 ### 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=charlesssssz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=charlesssssz\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=charlesssssz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=charlesssssz\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=charlesssssz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=charlesssssz\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=charlesssssz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=charlesssssz\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=charlesssssz&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=charlesssssz\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=charlesssssz&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=charlesssssz\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
 ### 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=charlesssssz&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=charlesssssz\&theme=tokyo-night\&hide_border=true)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=charlesssssz&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=charlesssssz\&theme=tokyo-night\&hide_border=true)" width="100%" /> \</p>
 
 ---
 
