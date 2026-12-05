@@ -1,30 +1,92 @@
-# 👋 Hi, I'm Charles!
+# 👋 Hey there! I'm Charles Arile
 
-* 🎓 Currently a **Second-Year Computer Science Student** at **Batangas State University**.
-* 💼 Aspiring to become a **Web Developer**, with a focus on building responsive web applications, clean front-end UI, and modern software design.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Second-Year+Computer+Science+Student;Aspiring+Web+Developer;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Second-Year+Computer+Science+Student;Aspiring+Web+Developer;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Code)" alt="Typing SVG" />
+\</p>
 
----
-
-## 💻 Tech Stack & Tools
-
-### Languages & Web
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-### Platforms & Hardware
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![AntiGravity IDE](https://img.shields.io/badge/AntiGravity_IDE-2C2C2C?style=for-the-badge&logo=codeforces&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=charlesssssz&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=charlesssssz\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+\</p>
 
 ---
 
-## 📚 Currently Learning
+### 💫 About Me
 
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+🎓 Second-Year Computer Science Student at **Batangas State University**
+
+💻 Aspiring Web Developer interested in building responsive websites, clean user interfaces, and practical software solutions.
+
+🚀 Currently exploring web development, software engineering, and different technologies through hands-on projects.
+
+🌱 Always learning, experimenting, and improving one line of code at a time.
+
+💬 Open to collaboration, learning opportunities, and connecting with fellow developers!
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,java,html,css,js](https://skillicons.dev/icons?i=cpp,python,java,html,css,js)" />
+\</p>
+
+**Tools & Platforms**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino,mysql,idea](https://skillicons.dev/icons?i=git,github,vscode,arduino,mysql,idea)" /> \</p>
+
+**Currently Exploring**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,mysql,js,python](https://skillicons.dev/icons?i=java,mysql,js,python)" />
+\</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project                     | Description                                                                         | Technologies                |
+| :-------------------------- | :---------------------------------------------------------------------------------- | :-------------------------- |
+| **ResQ-Scan**               | AI-assisted post-disaster damage assessment and relief prioritization platform.     | Python, Web Technologies    |
+| **EquiWork**                | A job posting and matching platform for informal and short-term employment.         | Java, HTML, CSS, JavaScript |
+| **Smart Waste Segregation** | Arduino-based waste segregation and bin monitoring system with email notifications. | Arduino, ESP32, C++         |
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=charlesssssz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=charlesssssz\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=charlesssssz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=charlesssssz\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=charlesssssz&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=charlesssssz\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+### 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=charlesssssz&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=charlesssssz\&theme=tokyo-night\&hide_border=true)" width="100%" />
+\</p>
+
+---
+
+### 🤝 Let's Connect!
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/charlesssssz](https://github.com/charlesssssz)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>"Code. Learn. Build. Repeat."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile!
+\</p>
